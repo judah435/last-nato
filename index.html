@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>My Portfolio</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav>
+<h2>My Portfolio</h2>
+<ul>
+<li><a href="index.html">Home</a></li>
+<li><a href="skills.html">Skills</a></li>
+<li><a href="projects.html">Projects</a></li>
+<li><a href="contact.html">Contact</a></li>
+</ul>
+</nav>
+
+<section class="hero">
+<h1>Aljudh G. Rañon</h1>
+<p>Aspiring Web Developer</p>
+</section>
+<div id="profile-container" onmouseover="imageHover()" onmouseout="imageHoverOut()">
+<img src="03e9eef1-290d-4ab5-824e-8a5503b95160.jfif" alt="" width="200px" height="200px">
+</div>
+
+<p class="intro-text">
+Welcome to my portfolio! I am passionate about web development and eager to learn and grow in this field. <br>Here you can find information about my skills, projects, and experience. Feel free to explore and contact me <br> if you have any questions or opportunities!
+</p>
+
+<section class="section">
+<h2 id="about-heading" onmouseover="headingHover()" onmouseout="headingOut()">About Me</h2>
+<div id="box" onmouseover="cont()" onmouseout="contOut()">
+<p>
+Hello! My name is Aljudh G. Rañon. I enjoy learning web development
+and creating responsive websites using HTML, CSS, and JavaScript.
+</p>
+</div>
+</section>
+
+<footer>
+<p>© 2026 My Portfolio</p>
+</footer>
+
+<script>
+   function cont() {
+    let box = document.getElementById("box");
+    box.style.transform = "scale(1.05)";
+    box.style.transition = "0.3s";
+}
+
+function contOut() {
+    let box = document.getElementById("box");
+    box.style.transform = "scale(1)";
+}
+
+function imageHover() {
+    let container = document.getElementById("profile-container");
+    container.style.transform = "scale(1.1)";
+    container.style.transition = "0.3s";
+}
+
+function imageHoverOut() {
+    let container = document.getElementById("profile-container");
+    container.style.transform = "scale(1)";
+}
+
+function headingHover() {
+    let heading = document.getElementById("about-heading");
+    heading.textContent = "Hi!";
+}
+
+function headingOut() {
+    let heading = document.getElementById("about-heading");
+    heading.textContent = "About Me";
+}
+
+/* Navigation active link highlight */
+
+let links = document.querySelectorAll("nav ul li a");
+
+links.forEach(link => {
+    link.addEventListener("click", function() {
+        links.forEach(l => l.classList.remove("active"));
+        this.classList.add("active");
+    });
+});
+</script>
+
+
+</body>
+</html>

@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contact Me</title>
+<link rel="stylesheet" href="style.css">
+
+<style>
+.contact-section{
+text-align: center;
+padding: 40px;
+}
+
+.contact-box{
+max-width:400px;
+margin:30px auto;
+padding:25px;
+border-radius:10px;
+
+background: rgba(255,255,255,0.1);
+backdrop-filter: blur(5px);
+
+color:white;
+transition: all 0.3s ease;
+}
+
+.contact-box a{
+color:white;
+text-decoration:none;
+}
+
+</style>
+
+</head>
+<body>
+
+<nav>
+<h2>My Portfolio</h2>
+<ul>
+<li><a href="index.html">Home</a></li>
+<li><a href="skills.html">Skills</a></li>
+<li><a href="projects.html">Projects</a></li>
+<li><a href="contact.html">Contact</a></li>
+</ul>
+</nav>
+
+<section class="contact-section">
+
+<h1>Contact Me</h1>
+<p>If you have questions or opportunities, feel free to contact me.</p>
+
+<div class="contact-box" id="contactBox">
+
+<p><strong>Contact Information</strong></p>
+
+<p>Email:
+<a href="https://www.facebook.com/aljudh.g.ranon" target="_blank">
+Aljudh G. Rañon
+</a>
+</p>
+
+<p>Phone: 0092 460 2405</p>
+
+</div>
+
+</section>
+
+<footer>
+<p>© 2026 My Portfolio</p>
+</footer>
+
+<script>
+
+/* JavaScript hover functionality */
+
+let box = document.getElementById("contactBox");
+
+box.onmouseover = function(){
+box.style.background = "rgba(255,255,255,0.25)";
+box.style.transform = "scale(1.05)";
+box.style.boxShadow = "0 10px 20px rgba(0,0,0,0.4)";
+}
+
+box.onmouseout = function(){
+box.style.background = "rgba(255,255,255,0.1)";
+box.style.transform = "scale(1)";
+box.style.boxShadow = "none";
+}
+
+</script>
+
+</body>
+</html>

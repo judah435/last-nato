@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Projects</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav>
+<h2>My Portfolio</h2>
+<ul>
+<li><a href="index.html">Home</a></li>
+<li><a href="skills.html">Skills</a></li>
+<li><a href="projects.html">Projects</a></li>
+<li><a href="contact.html">Contact</a></li>
+</ul>
+</nav>
+
+<section class="section">
+<h2>My Projects</h2>
+
+<div class="projects" onmouseover="projectHover(this)" onmouseout="projectOut(this)">
+    <p>This is some of the projects i have made</p>
+</div>
+</section>
+
+<div class="projects" onmouseover="projectHover(this)" onmouseout="projectOut(this)">
+    Love Calculator <br>
+    <img src="2026-03-11 (67).png" alt="" width="200px" height="200px">
+   
+</div>
+<div class="projects" onmouseover="projectHover(this)" onmouseout="projectOut(this)">
+    Guessing Game <br>
+    <img src="2026-03-11 (65).png" alt="" width="200px" height="200px">
+    <img src="2026-03-11 (63).png" alt="" width="200px" height="200px">
+    <img src="2026-03-11 (62).png" alt="" width="200px" height="200px">
+    <br>
+
+</div>
+<footer>
+<p>© 2026 My Portfolio</p>
+</footer>
+
+<script>
+    function projectHover(el) {
+    el.style.transform = "scale(1.05)";
+    el.style.transition = "0.3s";
+}
+
+function projectOut(el) {
+    el.style.transform = "scale(1)";
+}
+
+</script>
+</body>
+</html>
